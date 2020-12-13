@@ -17,6 +17,12 @@ Welcome to the ruy_lopez wiki!
 | black chess knight | ♞ |
 | black chess pawn   | ♟︎ |
 
+### Ruy Lopez, Exchange
+
+| Move | Explanation        |
+| ---- | ------------------ |
+| | |
+
 ### Ruy Lopez, Closed
 
 | Move | Explanation        |
@@ -40,3 +46,21 @@ Welcome to the ruy_lopez wiki!
 | ♙h3 |  |
 
 ![Ruy Lopez, Closed](https://github.com/jmorgancusick/ruy_lopez/blob/main/closed/h3.png?raw=true)
+
+### Ruy Lopez, Berlin Defense
+
+| Move | Explanation        |
+| ---- | ------------------ |
+| | |
+
+### Ruy Lopez, Archangel
+
+| Move | Explanation        |
+| ---- | ------------------ |
+| | |
+
+### Ruy Lopez, Closed
+
+| Move | Explanation        |
+| ---- | ------------------ |
+| | |

@@ -39,3 +39,4 @@ Welcome to the ruy_lopez wiki!
 | ♟︎d6 |  |
 | ♙h3 |  |
 
+![Alt attribute text Here](closed/h3.png)

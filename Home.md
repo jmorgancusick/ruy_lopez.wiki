@@ -59,7 +59,7 @@ Welcome to the ruy_lopez wiki! Enjoy the Spanish Game.
 | ---- | ------------------ |
 | | |
 
-### Ruy Lopez, Closed
+### Ruy Lopez, Open
 
 | Move | Explanation        |
 | ---- | ------------------ |

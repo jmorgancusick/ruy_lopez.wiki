@@ -32,7 +32,7 @@ Welcome to the ruy_lopez wiki! Enjoy the Spanish Game.
 
 ![Ruy Lopez, Exchange](https://github.com/jmorgancusick/ruy_lopez/blob/main/exchange/c6.png?raw=true)
 
-White should **NOT** capture the pawn on e5 with his knight. Black can follow up with queen to d4, recapture the pawn, force a queen exchange and cause white to lose castling rights.
+White should **NOT** capture the pawn on e5 with their knight. Black can follow up with queen to d4, recapture the pawn, force a queen exchange and cause white to lose castling rights.
 
 ## Ruy Lopez, Closed
 
@@ -46,7 +46,7 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 | ♟︎a6 |  |
 | ♗a4 |  |
 | ♞f6 |  |
-| ♔g1 | Castling is safe because if knight captures the e4 pawn (Open variation), rook to e1 is coming. This puts pressure on both the knight and the pawn. The knight has to retreat and white can capture the pawn on e5 with his or her knight. |
+| ♔g1 | Castling is safe because if knight captures the e4 pawn (Open variation), rook to e1 is coming. This puts pressure on both the knight and the pawn. The knight has to retreat and white can capture the pawn on e5 with their knight. |
 | ♝e7 |  |
 | ♖e1 |  |
 | ♟︎b5 |  |

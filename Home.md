@@ -30,6 +30,8 @@ Welcome to the ruy_lopez wiki! Enjoy the Spanish Game.
 | ♗c6 |  |
 | ♟︎d6 |  |
 
+![Ruy Lopez, Closed](https://github.com/jmorgancusick/ruy_lopez/blob/main/exchange/c6.png?raw=true)
+
 White should **NOT** capture the pawn on e5 with his knight. Black can follow up with queen to d4, recapture the pawn, force a queen exchange and cause white to lose castling rights.
 
 ### Ruy Lopez, Closed

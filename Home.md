@@ -58,7 +58,7 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 
 ![Ruy Lopez, Closed](https://github.com/jmorgancusick/ruy_lopez/blob/main/closed/h3.png?raw=true)
 
-White's intention is to push their queen pawn to d4. They're also looking to develop their knight to g3 and initiate an attack on the king side.
+White's intention is to push their d4 pawn. They're also looking to develop their knight to g3 and initiate an attack on the king side.
 
 ### Ruy Lopez, Berlin Defense
 

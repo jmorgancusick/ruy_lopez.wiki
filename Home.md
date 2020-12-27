@@ -17,7 +17,7 @@ Welcome to the ruy_lopez wiki! Enjoy the Spanish Game.
 | black chess knight | ♞ |
 | black chess pawn   | ♟︎ |
 
-### Ruy Lopez, Exchange
+## Ruy Lopez, Exchange
 
 | Move | Explanation        |
 | ---- | ------------------ |
@@ -34,7 +34,7 @@ Welcome to the ruy_lopez wiki! Enjoy the Spanish Game.
 
 White should **NOT** capture the pawn on e5 with his knight. Black can follow up with queen to d4, recapture the pawn, force a queen exchange and cause white to lose castling rights.
 
-### Ruy Lopez, Closed
+## Ruy Lopez, Closed
 
 | Move | Explanation        |
 | ---- | ------------------ |
@@ -60,7 +60,7 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 
 White's intention is to push their pawn to d4. They're also looking to develop their knight to g3 and initiate an attack on the king side.
 
-### Ruy Lopez, Marshall Attack
+## Ruy Lopez, Marshall Attack
 
 | Move | Explanation        |
 | ---- | ------------------ |
@@ -93,7 +93,7 @@ White's intention is to push their pawn to d4. They're also looking to develop t
 
 Black is sacrificing a pawn for the initiative. A few moves into the variation they have a strong attack on the king side with their bishop pair and queen.
 
-### Ruy Lopez, Berlin Defense
+## Ruy Lopez, Berlin Defense
 
 | Move | Explanation        |
 | ---- | ------------------ |
@@ -118,7 +118,7 @@ Black is sacrificing a pawn for the initiative. A few moves into the variation t
 
 White is attempting to get a passed pawn on the king side. Trading out pieces is good for white. Black is trying to use his bishop pair to compensate for his double pawns. Black will attempt to apply stronger pressure in the mid-game before trading.
 
-### Ruy Lopez, Archangel
+## Ruy Lopez, Archangel
 
 | Move | Explanation        |
 | ---- | ------------------ |
@@ -139,7 +139,7 @@ White is attempting to get a passed pawn on the king side. Trading out pieces is
 
 Black is starting an attack by applying pressure to the e4 pawn.
 
-### Ruy Lopez, Open
+## Ruy Lopez, Open
 
 | Move | Explanation        |
 | ---- | ------------------ |

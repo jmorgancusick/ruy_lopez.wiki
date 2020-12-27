@@ -83,6 +83,8 @@ White's intention is to push their queen pawn to d4. They're also looking to dev
 
 ![Ruy Lopez, Berlin Defense](https://github.com/jmorgancusick/ruy_lopez/blob/main/berlin/d8.png?raw=true)
 
+White is attempting to get a passed pawn on the king side. Trading out pieces is good for white. Black is trying to use his bishop pair to compensate for his double pawns. Black will attempt to apply stronger pressure in the mid-game before trading.
+
 ### Ruy Lopez, Archangel
 
 | Move | Explanation        |

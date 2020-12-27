@@ -68,6 +68,18 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 | ♞c6 |  |
 | ♗b5 |  |
 | ♞f6 |  |
+| ♔g1 |  |
+| ♞e4 |  |
+| ♙d4 |  |
+| ♞d6 |  |
+| ♗c6 |  |
+| ♟︎c6 |  |
+| ♗e5 |  |
+| ♞f5 |  |
+| ♕d8 |  |
+| ♚d8 |  |
+
+![Ruy Lopez, Closed](https://github.com/jmorgancusick/ruy_lopez/blob/main/berlin/d8.png?raw=true)
 
 ### Ruy Lopez, Archangel
 

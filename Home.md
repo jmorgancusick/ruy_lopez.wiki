@@ -116,7 +116,7 @@ Black is sacrificing a pawn for the initiative. A few moves into the variation t
 
 ![Ruy Lopez, Berlin Defense](https://github.com/jmorgancusick/ruy_lopez/blob/main/berlin/d8.png?raw=true)
 
-White is attempting to get a passed pawn on the king side. Trading out pieces is good for white. Black is trying to use his bishop pair to compensate for his double pawns. Black will attempt to apply stronger pressure in the mid-game before trading.
+White is attempting to get a passed pawn on the king side. Trading out pieces is good for white. Black is trying to use his bishop pair to compensate for his doubled pawns. Black will attempt to apply stronger pressure in the mid-game before trading.
 
 ## Ruy Lopez, Archangel
 

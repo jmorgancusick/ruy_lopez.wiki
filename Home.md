@@ -60,6 +60,39 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 
 White's intention is to push their pawn to d4. They're also looking to develop their knight to g3 and initiate an attack on the king side.
 
+### Ruy Lopez, Marshall Attack
+
+| Move | Explanation        |
+| ---- | ------------------ |
+| ♙e4 |  |
+| ♟︎e5 |  |
+| ♘f3 |  |
+| ♞c6 |  |
+| ♗b5 |  |
+| ♟︎a6 |  |
+| ♗a4 |  |
+| ♞f6 |  |
+| ♔g1 |  |
+| ♝e7 |  |
+| ♖e1 |  |
+| ♟︎b5 |  |
+| ♗b3 |  |
+| ♚g8 |  |
+| ♙c3 |  |
+| ♟︎d5 |  |
+| ♙d5 |  |
+| ♞d5 |  |
+| ♘e5 |  |
+| ♞e5 |  |
+| ♖e5 |  |
+| ♟︎c6 |  |
+| ♙d4 |  |
+| ♝d6 |  |
+
+![Ruy Lopez, Closed](https://github.com/jmorgancusick/ruy_lopez/blob/main/marshall/h3.png?raw=true)
+
+Black is sacrificing a pawn for the initiative. A few moves into the variation they have a strong attack on the king side with their bishop pair and queen.
+
 ### Ruy Lopez, Berlin Defense
 
 | Move | Explanation        |

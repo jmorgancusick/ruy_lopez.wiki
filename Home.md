@@ -58,6 +58,8 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 
 ![Ruy Lopez, Closed](https://github.com/jmorgancusick/ruy_lopez/blob/main/closed/h3.png?raw=true)
 
+White's intention is to push their queen pawn to d4. They're also looking to develop their knight to g3 and initiate an attack on the king side.
+
 ### Ruy Lopez, Berlin Defense
 
 | Move | Explanation        |
@@ -96,9 +98,11 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 | ♔g1 |  |
 | ♟︎b5 |  |
 | ♗b3 |  |
-| ♝b7 | Black is starting an attack on the e4 pawn |
+| ♝b7 |  |
 
 ![Ruy Lopez, Archangel](https://github.com/jmorgancusick/ruy_lopez/blob/main/archangel/b7.png?raw=true)
+
+Black is starting an attack by applying pressure to the e4 pawn.
 
 ### Ruy Lopez, Open
 
@@ -117,4 +121,4 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 
 ![Ruy Lopez, Open](https://github.com/jmorgancusick/ruy_lopez/blob/main/open/e4.png?raw=true)
 
-Two common options for white are rook to e1 and pawn to d4.
+Two common options for white are rook to e1 and pawn to d4. At some point, white needs to recapture a pawn.

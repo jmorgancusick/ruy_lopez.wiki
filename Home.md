@@ -85,7 +85,20 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 
 | Move | Explanation        |
 | ---- | ------------------ |
-|  |  |
+| ♙e4 |  |
+| ♟︎e5 |  |
+| ♘f3 |  |
+| ♞c6 |  |
+| ♗b5 |  |
+| ♟︎a6 |  |
+| ♗a4 |  |
+| ♞f6 |  |
+| ♔g1 |  |
+| ♟︎b5 |  |
+| ♗b3 |  |
+| ♝b7 | Black is starting an attack on the e4 pawn |
+
+![Ruy Lopez, Closed](https://github.com/jmorgancusick/ruy_lopez/blob/main/archangel/b7.png?raw=true)
 
 ### Ruy Lopez, Open
 
@@ -100,5 +113,5 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 | ♗a4 |  |
 | ♞f6 |  |
 | ♔g1 |  |
-| ♞e4 | knight captures pawn |
+| ♞e4 |  |
 | ♖e1 |  |

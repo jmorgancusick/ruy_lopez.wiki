@@ -62,7 +62,12 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 
 | Move | Explanation        |
 | ---- | ------------------ |
-| | |
+| ♙e4 |  |
+| ♟︎e5 |  |
+| ♘f3 |  |
+| ♞c6 |  |
+| ♗b5 |  |
+| ♞f6 |  |
 
 ### Ruy Lopez, Archangel
 

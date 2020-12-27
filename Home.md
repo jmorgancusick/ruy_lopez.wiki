@@ -30,7 +30,7 @@ Welcome to the ruy_lopez wiki! Enjoy the Spanish Game.
 | ♗c6 |  |
 | ♟︎d6 |  |
 
-![Ruy Lopez, Closed](https://github.com/jmorgancusick/ruy_lopez/blob/main/exchange/c6.png?raw=true)
+![Ruy Lopez, Exchange](https://github.com/jmorgancusick/ruy_lopez/blob/main/exchange/c6.png?raw=true)
 
 White should **NOT** capture the pawn on e5 with his knight. Black can follow up with queen to d4, recapture the pawn, force a queen exchange and cause white to lose castling rights.
 
@@ -79,7 +79,7 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 | ♕d8 |  |
 | ♚d8 |  |
 
-![Ruy Lopez, Closed](https://github.com/jmorgancusick/ruy_lopez/blob/main/berlin/d8.png?raw=true)
+![Ruy Lopez, Berlin Defense](https://github.com/jmorgancusick/ruy_lopez/blob/main/berlin/d8.png?raw=true)
 
 ### Ruy Lopez, Archangel
 
@@ -98,7 +98,7 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 | ♗b3 |  |
 | ♝b7 | Black is starting an attack on the e4 pawn |
 
-![Ruy Lopez, Closed](https://github.com/jmorgancusick/ruy_lopez/blob/main/archangel/b7.png?raw=true)
+![Ruy Lopez, Archangel](https://github.com/jmorgancusick/ruy_lopez/blob/main/archangel/b7.png?raw=true)
 
 ### Ruy Lopez, Open
 
@@ -114,4 +114,7 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 | ♞f6 |  |
 | ♔g1 |  |
 | ♞e4 |  |
-| ♖e1 |  |
+
+![Ruy Lopez, Open](https://github.com/jmorgancusick/ruy_lopez/blob/main/open/e4.png?raw=true)
+
+Two common options for white are rook to e1 and pawn to d4.

@@ -46,7 +46,7 @@ White should **NOT** capture the pawn on e5 with his knight. Black can follow up
 | ♟︎a6 |  |
 | ♗a4 |  |
 | ♞f6 |  |
-| ♔g1 | Castling is safe because if knight captures the e4 pawn, rook to e1 is coming. This puts pressure on both the knight and the pawn. The knight has to retreat and white can capture the pawn on e5 with his or her knight. |
+| ♔g1 | Castling is safe because if knight captures the e4 pawn (Archangel variation), rook to e1 is coming. This puts pressure on both the knight and the pawn. The knight has to retreat and white can capture the pawn on e5 with his or her knight. |
 | ♝e7 |  |
 | ♖e1 |  |
 | ♟︎b5 |  |

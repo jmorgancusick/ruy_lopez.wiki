@@ -93,7 +93,33 @@ White's intention is to push their pawn to d4. They're also looking to develop t
 
 Black is sacrificing a pawn for the initiative. A few moves into the variation they have a strong attack on the king side with their bishop pair and queen.
 
-## Ruy Lopez, Berlin Defense
+## Ruy Lopez, Berlin Defense, Anti-Berlin
+
+| Move | Explanation        |
+| ---- | ------------------ |
+| ♙e4 |  |
+| ♟︎e5 |  |
+| ♘f3 |  |
+| ♞c6 |  |
+| ♗b5 |  |
+| ♞f6 |  |
+| ♙d3 |  |
+| ♝c5 |  |
+| ♙c3 | White can't bishop capture knight, followed by knight capture pawn because black can move Queen to d4 (similar to the common mistake in the Exchange variation). Pawn to c3 prepares d4 push, but also white's retreating bishop (see Closed variation) can move directly to c2. |
+| ♚g8 |  |
+| ♔g1 |  |
+| ♟︎d6 |  |
+| ♘d2 | classic Ruy Lopez knight to king side movement |
+| ♟︎a6 |  |
+| ♗a4 |  |
+| ♟︎b5 |  |
+| ♗c2 |  |
+
+![Ruy Lopez, Berlin Defense](https://github.com/jmorgancusick/ruy_lopez/blob/main/berlin/anti/c2.png?raw=true)
+
+White is avoiding the Berlin Endgame by preventing the queens from be traded out early. White intends to push d4, and move knight to king side and ultimately to f5.
+
+## Ruy Lopez, Berlin Defense, Berlin Endgame
 
 | Move | Explanation        |
 | ---- | ------------------ |
@@ -114,7 +140,7 @@ Black is sacrificing a pawn for the initiative. A few moves into the variation t
 | ♕d8 |  |
 | ♚d8 |  |
 
-![Ruy Lopez, Berlin Defense](https://github.com/jmorgancusick/ruy_lopez/blob/main/berlin/d8.png?raw=true)
+![Ruy Lopez, Berlin Defense](https://github.com/jmorgancusick/ruy_lopez/blob/main/berlin/endgame/d8.png?raw=true)
 
 White is attempting to get a passed pawn on the king side. Trading out pieces is good for white. Black is trying to use their bishop pair to compensate for their doubled pawns. Black will attempt to apply stronger pressure in the mid-game before trading.
 

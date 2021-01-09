@@ -144,6 +144,10 @@ White is avoiding the Berlin Endgame by preventing the queens from be traded out
 
 White is attempting to get a passed pawn on the king side. Trading out pieces is good for white. Black is trying to use their bishop pair to compensate for their doubled pawns. Black will attempt to apply stronger pressure in the mid-game before trading.
 
+Generally White does not want to check here with rook to d1. Such a move grants white a tempo temporarily, but white later loses two tempo trying to develop the a1 rook.
+
+A better move for white is h3, preparing the pawn avalanche and immediately playing to their pawn advantage on the kind side.
+
 ## Ruy Lopez, Archangel
 
 | Move | Explanation        |
